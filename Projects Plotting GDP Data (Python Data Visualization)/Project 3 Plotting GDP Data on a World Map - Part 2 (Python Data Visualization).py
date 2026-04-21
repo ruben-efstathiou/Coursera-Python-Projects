@@ -140,7 +140,7 @@ def render_world_map(gdpinfo, codeinfo, plot_countries, year, map_file):
     
     worldmap_chart = pygal.maps.world.World()
     worldmap_chart.title = ("GDP by country for " + year
-                            + " (log scale), unified by common country NAME")
+                            + " (log scale), unified by common country CODE")
     worldmap_chart.add("GDP for " + year, gdp_by_country_dict)
     worldmap_chart.add("No country data", no_country_code_data_set)
     worldmap_chart.add("No year data", no_gdp_data_set)
